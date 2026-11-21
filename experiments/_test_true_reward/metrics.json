@@ -1,0 +1,16 @@
+{
+  "experiment": "true_reward_test",
+  "reward_mode": "true_reward",
+  "backend": "simulated",
+  "evidence_level": "SIMULATED",
+  "steps": 6,
+  "seed": 7,
+  "n_tasks": 8,
+  "final": {
+    "accuracy": 0.5,
+    "correct": 4,
+    "n": 8,
+    "code_block_rate": 0.0
+  },
+  "note": "Simulated smoke run (no real RLVR training). Use trl-grpo backend on GPU for empirical evidence."
+}

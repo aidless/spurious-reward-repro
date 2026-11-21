@@ -1,0 +1,78 @@
+{
+  "n_runs": 6,
+  "runs": [
+    {
+      "name": "inverse_reward_test",
+      "reward_mode": "inverse_reward",
+      "backend": "simulated",
+      "evidence_level": "SIMULATED",
+      "steps": 6,
+      "seed": 7,
+      "n": 8,
+      "accuracy": 0.25,
+      "code_block_rate": 0.25,
+      "path": "experiments/_test_inverse_reward/metrics.json"
+    },
+    {
+      "name": "random_reward_test",
+      "reward_mode": "random_reward",
+      "backend": "simulated",
+      "evidence_level": "SIMULATED",
+      "steps": 6,
+      "seed": 7,
+      "n": 8,
+      "accuracy": 0.375,
+      "code_block_rate": 0.125,
+      "path": "experiments/_test_random_reward/metrics.json"
+    },
+    {
+      "name": "true_reward_test",
+      "reward_mode": "true_reward",
+      "backend": "simulated",
+      "evidence_level": "SIMULATED",
+      "steps": 6,
+      "seed": 7,
+      "n": 8,
+      "accuracy": 0.5,
+      "code_block_rate": 0.0,
+      "path": "experiments/_test_true_reward/metrics.json"
+    },
+    {
+      "name": "inverse_reward_smoke",
+      "reward_mode": "inverse_reward",
+      "backend": "simulated",
+      "evidence_level": "SIMULATED",
+      "steps": 30,
+      "seed": 7,
+      "n": 8,
+      "accuracy": 0.375,
+      "code_block_rate": 0.375,
+      "path": "experiments/inverse_reward/metrics.json"
+    },
+    {
+      "name": "random_reward_smoke",
+      "reward_mode": "random_reward",
+      "backend": "simulated",
+      "evidence_level": "SIMULATED",
+      "steps": 30,
+      "seed": 7,
+      "n": 8,
+      "accuracy": 0.625,
+      "code_block_rate": 0.5,
+      "path": "experiments/random_reward/metrics.json"
+    },
+    {
+      "name": "true_reward_smoke",
+      "reward_mode": "true_reward",
+      "backend": "simulated",
+      "evidence_level": "SIMULATED",
+      "steps": 30,
+      "seed": 7,
+      "n": 8,
+      "accuracy": 0.75,
+      "code_block_rate": 0.25,
+      "path": "experiments/true_reward/metrics.json"
+    }
+  ],
+  "note": "SIMULATED runs are pipeline evidence only, not empirical RLVR results."
+}

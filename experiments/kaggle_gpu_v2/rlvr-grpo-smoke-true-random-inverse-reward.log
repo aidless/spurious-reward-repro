@@ -1,0 +1,44 @@
+[{"stream_name":"stderr","time":33.019887816,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":33.020478287,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/import_utils.py\", line 111, in _get_module\n"}
+,{"stream_name":"stderr","time":33.020487976,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":33.020492553,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":33.020496242,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":33.020499936,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":33.020504123,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":33.020508398,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1404, in _gcd_import\n"}
+,{"stream_name":"stderr","time":33.020513057,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1369, in _find_and_load\n"}
+,{"stream_name":"stderr","time":33.020517408,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1340, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":33.020522,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":33.020526138,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1027, in exec_module\n"}
+,{"stream_name":"stderr","time":33.020530056,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":33.020534624,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/trainer/grpo_trainer.py\", line 48, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":33.020539358,"data":"    from .callbacks import SyncRefModelCallback\n"}
+,{"stream_name":"stderr","time":33.020543056,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/trainer/callbacks.py\", line 41, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":33.020547816,"data":"    from ..mergekit_utils import MergeConfig, merge_models, upload_model_to_hf\n"}
+,{"stream_name":"stderr","time":33.020551757,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/mergekit_utils.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":33.020555604,"data":"    from mergekit.config import MergeConfiguration\n"}
+,{"stream_name":"stderr","time":33.020559794,"data":"ModuleNotFoundError: No module named 'mergekit'\n"}
+,{"stream_name":"stderr","time":33.020716703,"data":"\n"}
+,{"stream_name":"stderr","time":33.020726866,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":33.020731027,"data":"\n"}
+,{"stream_name":"stderr","time":33.020734173,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":33.021244431,"data":"  File \"/kaggle/src/script.py\", line 36, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":33.021251973,"data":"    from trl import GRPOConfig, GRPOTrainer\n"}
+,{"stream_name":"stderr","time":33.021256276,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1429, in _handle_fromlist\n"}
+,{"stream_name":"stderr","time":33.021260154,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/import_utils.py\", line 102, in __getattr__\n"}
+,{"stream_name":"stderr","time":33.021263842,"data":"    value = getattr(module, name)\n"}
+,{"stream_name":"stderr","time":33.021267289,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/import_utils.py\", line 101, in __getattr__\n"}
+,{"stream_name":"stderr","time":33.021289608,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":33.021293096,"data":"  File \"/usr/local/lib/python3.13/dist-packages/trl/import_utils.py\", line 113, in _get_module\n"}
+,{"stream_name":"stderr","time":33.021296359,"data":"    raise RuntimeError(\n"}
+,{"stream_name":"stderr","time":33.021312778,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":33.021316912,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":33.021321014,"data":"RuntimeError: Failed to import trl.trainer.grpo_trainer because of the following error (look up to see its traceback):\n"}
+,{"stream_name":"stderr","time":33.021325076,"data":"No module named 'mergekit'\n"}
+,{"stream_name":"stderr","time":37.953420784,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":37.953464636,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":38.158951801,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":38.158974678,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":38.934116144,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":39.85164953,"data":"[NbConvertApp] Writing 302122 bytes to __results__.html\n"}
+]

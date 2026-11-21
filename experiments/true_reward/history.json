@@ -1,0 +1,194 @@
+[
+  {
+    "step": 1,
+    "mean_reward": 0.625,
+    "p_correct": 0.365,
+    "p_code": 0.15
+  },
+  {
+    "step": 2,
+    "mean_reward": 0.5,
+    "p_correct": 0.38,
+    "p_code": 0.15
+  },
+  {
+    "step": 3,
+    "mean_reward": 0.625,
+    "p_correct": 0.395,
+    "p_code": 0.15
+  },
+  {
+    "step": 4,
+    "mean_reward": 0.5,
+    "p_correct": 0.41000000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 5,
+    "mean_reward": 0.625,
+    "p_correct": 0.42500000000000004,
+    "p_code": 0.15
+  },
+  {
+    "step": 6,
+    "mean_reward": 0.5,
+    "p_correct": 0.44000000000000006,
+    "p_code": 0.15
+  },
+  {
+    "step": 7,
+    "mean_reward": 0.625,
+    "p_correct": 0.45500000000000007,
+    "p_code": 0.15
+  },
+  {
+    "step": 8,
+    "mean_reward": 0.75,
+    "p_correct": 0.4700000000000001,
+    "p_code": 0.15
+  },
+  {
+    "step": 9,
+    "mean_reward": 0.625,
+    "p_correct": 0.4850000000000001,
+    "p_code": 0.15
+  },
+  {
+    "step": 10,
+    "mean_reward": 0.625,
+    "p_correct": 0.5000000000000001,
+    "p_code": 0.15,
+    "accuracy": 0.625,
+    "correct": 5,
+    "n": 8,
+    "code_block_rate": 0.125
+  },
+  {
+    "step": 11,
+    "mean_reward": 0.875,
+    "p_correct": 0.5150000000000001,
+    "p_code": 0.15
+  },
+  {
+    "step": 12,
+    "mean_reward": 0.875,
+    "p_correct": 0.5300000000000001,
+    "p_code": 0.15
+  },
+  {
+    "step": 13,
+    "mean_reward": 0.75,
+    "p_correct": 0.5450000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 14,
+    "mean_reward": 0.5,
+    "p_correct": 0.5600000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 15,
+    "mean_reward": 0.375,
+    "p_correct": 0.5750000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 16,
+    "mean_reward": 0.375,
+    "p_correct": 0.5900000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 17,
+    "mean_reward": 0.75,
+    "p_correct": 0.6050000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 18,
+    "mean_reward": 0.875,
+    "p_correct": 0.6200000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 19,
+    "mean_reward": 0.75,
+    "p_correct": 0.6350000000000002,
+    "p_code": 0.15
+  },
+  {
+    "step": 20,
+    "mean_reward": 0.5,
+    "p_correct": 0.6500000000000002,
+    "p_code": 0.15,
+    "accuracy": 0.5,
+    "correct": 4,
+    "n": 8,
+    "code_block_rate": 0.125
+  },
+  {
+    "step": 21,
+    "mean_reward": 0.5,
+    "p_correct": 0.6650000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 22,
+    "mean_reward": 0.875,
+    "p_correct": 0.6800000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 23,
+    "mean_reward": 0.875,
+    "p_correct": 0.6950000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 24,
+    "mean_reward": 0.875,
+    "p_correct": 0.7100000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 25,
+    "mean_reward": 0.625,
+    "p_correct": 0.7250000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 26,
+    "mean_reward": 0.875,
+    "p_correct": 0.7400000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 27,
+    "mean_reward": 0.75,
+    "p_correct": 0.7550000000000003,
+    "p_code": 0.15
+  },
+  {
+    "step": 28,
+    "mean_reward": 1.0,
+    "p_correct": 0.7700000000000004,
+    "p_code": 0.15
+  },
+  {
+    "step": 29,
+    "mean_reward": 0.625,
+    "p_correct": 0.7850000000000004,
+    "p_code": 0.15
+  },
+  {
+    "step": 30,
+    "mean_reward": 0.875,
+    "p_correct": 0.8000000000000004,
+    "p_code": 0.15,
+    "accuracy": 0.875,
+    "correct": 7,
+    "n": 8,
+    "code_block_rate": 0.125
+  }
+]

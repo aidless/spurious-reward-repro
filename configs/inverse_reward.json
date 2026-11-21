@@ -1,0 +1,9 @@
+{
+  "name": "inverse_reward_smoke",
+  "reward_mode": "inverse_reward",
+  "backend": "simulated",
+  "steps": 30,
+  "eval_every": 10,
+  "seed": 7,
+  "out_dir": "experiments/inverse_reward"
+}

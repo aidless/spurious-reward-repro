@@ -1,0 +1,11 @@
+[{"stream_name":"stderr","time":40.781648535,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":40.78168699,"data":"  File \"/kaggle/src/script.py\", line 17, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":40.781692872,"data":"    from trl import GRPOConfig, GRPOTrainer\n"}
+,{"stream_name":"stderr","time":40.781696354,"data":"ModuleNotFoundError: No module named 'trl'\n"}
+,{"stream_name":"stderr","time":47.235392925,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":47.235419659,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":47.487078669,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":47.487102378,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":48.254721958,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":49.306023702,"data":"[NbConvertApp] Writing 300000 bytes to __results__.html\n"}
+]
